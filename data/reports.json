@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:37:55.304Z",
+  "generatedAt": "2026-12-16T05:01:08.523Z",
   "company": "Sandbox Company US 7c70",
   "bs": {
     "meta": {
@@ -466,7 +466,7 @@
     "meta": {
       "company": "Sandbox Company US 7c70",
       "report": "AgedReceivables",
-      "period": "2026-12-15T00:37:55-08:00"
+      "period": "2026-12-15T21:01:08-08:00"
     },
     "buckets": [
       [
@@ -583,7 +583,7 @@
     "meta": {
       "company": "Sandbox Company US 7c70",
       "report": "AgedPayables",
-      "period": "2026-12-15T00:37:55-08:00"
+      "period": "2026-12-15T21:01:08-08:00"
     },
     "buckets": [
       [
